@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Raw and converted datasets
+data/bosch_raw/
+datasets/bosch_yolo/images/
+datasets/bosch_yolo/labels/
+
+# YOLO training run folders
+runs/
+
+# Large temporary model checkpoints
+*.onnx
+*.engine
+
+# Keep only selected project outputs manually copied to:
+# results/training_metrics/
+# results/selected_predictions/
+# models/bosch_yolo11n/best.pt
