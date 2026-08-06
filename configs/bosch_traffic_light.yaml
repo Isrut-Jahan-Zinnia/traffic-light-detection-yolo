@@ -1,0 +1,9 @@
+path: datasets/bosch_yolo
+train: images/train
+val: images/val
+
+names:
+  0: red
+  1: yellow
+  2: green
+  3: off_state

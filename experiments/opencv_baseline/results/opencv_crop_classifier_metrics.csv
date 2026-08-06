@@ -1,0 +1,6 @@
+method,class,true_positive,false_positive,false_negative,precision,recall,f1_score
+OpenCV crop-based HSV classifier,red,57,5,817,0.9194,0.0652,0.1218
+OpenCV crop-based HSV classifier,yellow,21,250,57,0.0775,0.2692,0.1203
+OpenCV crop-based HSV classifier,green,970,829,81,0.5392,0.9229,0.6807
+OpenCV crop-based HSV classifier,off_state,1,15,144,0.0625,0.0069,0.0124
+OpenCV crop-based HSV classifier,overall,1049,,,,,0.4884
